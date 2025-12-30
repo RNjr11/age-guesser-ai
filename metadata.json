@@ -1,0 +1,7 @@
+{
+  "name": "Age Guesser AI",
+  "description": "An AI-powered application that estimates your age from a photo using your webcam.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
